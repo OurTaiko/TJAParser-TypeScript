@@ -20,6 +20,7 @@ import { formatR, parseDouble, parseInt, roundDigits, time, tjaNumber } from '..
 import { TjaError, dotnetSort, parse, scroll } from '../src/parser.ts'
 import * as reference from '../src/reference.ts'
 import { sha256Hex } from '../src/sha256.ts'
+import * as songInfo from '../src/songInfo.ts'
 import { upperInvariant } from '../src/text.ts'
 
 const here = resolve(dirname(fileURLToPath(import.meta.url)), '..')
@@ -198,6 +199,12 @@ test('reads lines, comments and blocks', () => {
   expect(upperInvariant('ſtraße ı ﬀ')).toBe('STRAßE ı ﬀ')
   // JavaScript's trim would take the BOM inside the file and leave U+0085.
   expect(readLines('TITLE:\uFEFFa\u0085')[0].value).toBe('\uFEFFa')
+})
+
+test('reads what a chart names beside it', () => {
+  const info = songInfo.read(readLines('WAVE:a.ogg\nBGMOVIE:movie.mp4\nMOVIEOFFSET:-1.5\nBGIMAGE: back.png \nSCENEPRESET: night \nLYRICS: a.lrc, ,b.lrc\nCOURSE:Oni\n#START\n1,\n#END'))
+  expect(info).toMatchObject({ wave: 'a.ogg', movie: 'movie.mp4', movieOffset: -1.5, bgImage: 'back.png', scenePreset: 'night', lyrics: ['a.lrc', 'b.lrc'] })
+  expect(songInfo.read(readLines('COURSE:Oni\n#START\n1,\n#END')).bgImage).toBe('')
 })
 
 test('sorts like .NET', () => {

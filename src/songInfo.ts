@@ -38,6 +38,8 @@ export type SongInfo = {
   wave: string
   movie: string
   movieOffset: number
+  /** BGIMAGE, as written: the picture behind the play, relative to the chart. */
+  bgImage: string
   bpm: number
   offset: number
   /** SCENEPRESET: the name of the play backdrop the chart asks for. */
@@ -58,7 +60,7 @@ export function read(lines: readonly TjaLine[]): SongInfo {
       throw new TjaError('format', `Unsupported COURSE '${line.value}' (line ${line.line}).`)
     }
   }
-  const info: SongInfo = { title: 'Untitled', subtitle: '', wave: '', movie: '', movieOffset: 0, bpm: 120, offset: 0, scenePreset: '', lyrics: [], blocks: [] }
+  const info: SongInfo = { title: 'Untitled', subtitle: '', wave: '', movie: '', movieOffset: 0, bgImage: '', bpm: 120, offset: 0, scenePreset: '', lyrics: [], blocks: [] }
   let course = 'Oni'
   let level = 0
   for (const line of lines) {
@@ -98,6 +100,9 @@ export function read(lines: readonly TjaLine[]): SongInfo {
             break
           case 'BGMOVIE':
             info.movie = value
+            break
+          case 'BGIMAGE':
+            info.bgImage = value
             break
           case 'MOVIEOFFSET':
             info.movieOffset = tjaNumber(value) ?? 0

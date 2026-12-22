@@ -48,7 +48,8 @@ An editor gives it a `Recorder` (`parser.record`): it is then told every problem
 part of the chart is written, and the read goes on past errors.
 
 Not here: what an editor makes of that (completion, hover, lint, formatting …), which is
-OurTaikoEdit's `src/tja/analysis`.
+OurTaikoEdit's `src/tja/analysis`, and the header fields only a song list shows (`SongInfo`'s titles
+in other languages, `GENRE`, `MAKER`, `PREIMAGE`).
 
 ## Kept equal to the C# library
 
