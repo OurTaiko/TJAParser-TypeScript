@@ -1,0 +1,50 @@
+// Numbers the canonical text has to spell as .NET's "R" does: exponents with a sign and two
+// digits, sixteen whole digits before one appears, and what rounding to nine and twelve places leaves.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+#SCROLL 1e-7
+1111,
+#SCROLL 1e20
+1111,
+#SCROLL 0.1+1e17i
+1111,
+#SCROLL 123456789.123456789
+1111,
+#SCROLL 0.000033333333333
+1111,
+#HBSCROLL
+#SCROLL 1e-45
+1111,
+#SCROLL 1e16
+1111,
+#SCROLL 1e17-1e-5i
+1111,
+#SCROLL 1.7976931348623157e308
+1111,
+#SCROLL 5e-324
+1111,
+#BPMCHANGE 1e16
+1111,
+#BPMCHANGE 0.0001
+#MEASURE 1/1000
+1,
+#END
+COURSE:Hard
+LEVEL:5
+#START
+#BPMCHANGE 33.333333
+#MEASURE 7/8
+#SCROLL 0.3
+1111111,
+#MEASURE 0.1/0.3
+#SCROLL 1,5
+111,
+#DELAY 0.0000005
+#SUDDEN 0.0015 0.0019
+1111,
+#SUDDEN 0.0009 1e300
+1111,
+#LANE_ALPHA 33.3% 1.9
+#END

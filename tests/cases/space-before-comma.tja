@@ -1,0 +1,33 @@
+// White space between a number and its trailing comma: a double reads it, the exact reading
+// does not, and the block ends there.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+#MEASURE 4/4	,
+1111,
+#END
+COURSE:Hard
+LEVEL:5
+#START
+#DELAY 0.5	,
+1111,
+#END
+COURSE:Normal
+LEVEL:3
+#START
+#BPMCHANGE 150	,
+1111,
+#END
+COURSE:Easy
+LEVEL:1
+#START
+#MEASURE 3	,/4
+1111,
+#END
+BPM:120	,
+COURSE:Edit
+LEVEL:9
+#START
+1111,
+#END

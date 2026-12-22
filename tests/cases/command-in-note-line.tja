@@ -1,0 +1,9 @@
+// A # inside a note line is a command of its own (unknown, so only warned about), not a note:
+// the measure below has four slots.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+10#10,
+1111,
+#END

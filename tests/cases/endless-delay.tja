@@ -1,0 +1,58 @@
+// Delays past what a double holds: times become infinite, then NaN. NaN sorts first, the
+// larger of a number and NaN is NaN, and a branch judged from such bars has to agree.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+1111,
+#LANE_ALPHA 50 500
+#DELAY 1e306
+5008,
+#LANE_ALPHA 20 -500
+#JPOSSCROLL 1 100 1
+#DELAY -1e306
+1111,
+#LANE_ALPHA 80 500
+#JPOSSCROLL 1 100 0
+#GOGOSTART
+#SECTION
+#BRANCHSTART r,1,2
+#N
+5008,
+#LANE_ALPHA 10 100
+#E
+1111,
+#M
+2222,
+#BRANCHEND
+1111,
+#GOGOEND
+#END
+COURSE:Hard
+LEVEL:5
+#START
+1111,
+#DELAY 1e306
+1111,
+5008,
+#BRANCHSTART r,1,2
+#N
+1111,
+#E
+2222,
+#BRANCHEND
+3333,
+#END
+COURSE:Normal
+LEVEL:3
+#START
+#BMSCROLL
+1111,
+#DELAY -1e306
+2222,
+#BPMCHANGE 240
+1111,
+#DELAY 1e306
+#DELAY 1e306
+3333,
+#END

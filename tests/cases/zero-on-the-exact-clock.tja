@@ -1,0 +1,36 @@
+// Numbers that are above zero as doubles and zero on the exact scoring clock (past forty
+// decimals): the C# divides by them, which ends the block.
+BPM:1e-50
+COURSE:Oni
+LEVEL:8
+#START
+1111,
+#END
+BPM:120
+COURSE:Hard
+LEVEL:5
+#START
+1111,
+#BPMCHANGE 1e-50
+1111,
+#END
+COURSE:Normal
+LEVEL:3
+#START
+#MEASURE 1e-45/1e-45
+1111,
+#END
+COURSE:Easy
+LEVEL:1
+#START
+#MEASURE 1e-42/1e-41
+1111,
+#END
+COURSE:Edit
+LEVEL:9
+#START
+#DELAY 1e-50
+5008,
+#MEASURE 1e-42/1
+5008,
+#END

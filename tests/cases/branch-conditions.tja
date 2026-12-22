@@ -1,0 +1,63 @@
+// #BRANCHSTART as written in the wild: no comma after the type, a digit of another script
+// (.NET's \d takes it for the comma, then no number reads it), capitals for big notes only,
+// ranges, and conditions that do not read and keep the route.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+1111,
+#BRANCHSTART p 50,80
+#N
+1,
+#E
+2,
+#M
+3,
+#BRANCHSTART P50,80,l
+#N
+1,
+#E
+2,
+#BRANCHSTART p٣,1,2
+#N
+1,
+#M
+3,
+#BRANCHSTART p3,1,2
+#E
+2,
+#BRANCHSTART d,1,2,m
+#N
+1,
+#E
+2,
+#M
+3,
+#BRANCHSTART S,1e3,2e3
+#N
+1,
+#BRANCHSTART rb , 1 , 2 ,
+#N
+1,
+#BRANCHSTART İ,1,2
+#N
+1,
+#BRANCHSTART
+#N
+1,
+#BRANCHEND
+5008,
+#BRANCHSTART r,1,2
+#LEVELHOLD
+#N
+#LEVELHOLD
+1,
+#E
+7008,
+#M
+9008,
+#BRANCHEND
+1,
+#LEVELHOLD
+1,
+#END

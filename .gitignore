@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+lib/
+*.tgz
+# What the C# library writes for compare.sh, and its build.
+reference/

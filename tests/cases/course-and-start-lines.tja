@@ -1,0 +1,28 @@
+// What starts a course and a block: COURSE and #START in any ASCII case, and U+0085 before the
+// colon. COURſE only becomes COURSE in upper case: outside a block it names the course, inside one
+// it ends nothing and is read as notes. #STARTx and #ſTART start nothing.
+BPM:120
+course:Oni
+LEVEL:8
+#start p1
+1111,
+#END
+#Start	P2
+2222,
+#END
+COURſE:Hard
+LEVEL:5
+#STARTx
+#ſTART
+#START
+1212,
+#END
+COURSE:Easy
+LEVEL:1
+#START
+1,
+COURſE:Edit
+COURSE:Normal
+LEVEL:3
+#START
+1,

@@ -1,0 +1,33 @@
+// .NET reads +NaN and -NaN as NaN, so SCROLL takes them; a DELAY that is not finite is dropped.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+#SCROLL +NaN
+1111,
+#SCROLL -nan
+2222,
+#SCROLL 1
+#SUDDEN +NaN 1
+1111,
+#JPOSSCROLL NaN 100 1
+1111,
+#JPOSSCROLL +NaN 50 1
+1111,
+#JPOSSCROLL 1 -NaN 1
+1111,
+#END
+COURSE:Hard
+LEVEL:5
+#START
+#DELAY +NaN
+1111,
+#DELAY -Infinity
+1111,
+#END
+BPM:+NaN
+COURSE:Normal
+LEVEL:3
+#START
+1111,
+#END

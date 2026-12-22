@@ -1,0 +1,49 @@
+// #JPOSSCROLL across the ends of a 64-bit millisecond: the C# subtracts whole milliseconds as
+// long integers, so a difference past 2^63 wraps around and the earlier move ends at once.
+BPM:120
+OFFSET:1
+COURSE:Oni
+LEVEL:8
+#START
+#JPOSSCROLL 5 100 1
+1111,
+#DELAY 1e306
+#JPOSSCROLL 1 50 1
+1111,
+#END
+OFFSET:-1
+COURSE:Hard
+LEVEL:5
+#START
+#JPOSSCROLL 5 100 1
+1111,
+#DELAY 1e306
+#JPOSSCROLL 1 50 1
+1111,
+#END
+OFFSET:1
+COURSE:Normal
+LEVEL:3
+#START
+#DELAY -1e306
+#JPOSSCROLL 5 100 1
+1111,
+#DELAY 1e306
+#DELAY 1e306
+#JPOSSCROLL 1e300 50 1
+1111,
+#JPOSSCROLL Infinity 7 0
+#END
+OFFSET:0
+COURSE:Easy
+LEVEL:1
+#START
+#JPOSSCROLL 2 100 1
+1,
+#JPOSSCROLL 0.5 100 0
+1,
+#JPOSSCROLL 1e300 3+4i
+1,
+#JPOSSCROLL 0 -3-4i 2
+1,
+#END

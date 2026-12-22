@@ -1,0 +1,21 @@
+// .NET's case-insensitive match takes İ for an i, so İNF is Infinity; ınf is not.
+BPM:120
+COURSE:Oni
+LEVEL:8
+#START
+#SCROLL İNF
+1111,
+#SCROLL -İnfİnİty
+1111,
+#SCROLL ınf
+1111,
+#SCROLL 1+İnfi
+1111,
+#JPOSSCROLL İnf 100 1
+1111,
+#JPOSSCROLL 1 İNF 1
+1111,
+#HBSCROLL
+#SCROLL inf
+1111,
+#END

@@ -1,0 +1,31 @@
+// .NET's invariant upper case: the long s (ſ) is S, the dotless i (ı) is not I. So OFFſET and
+// #ſCROLL are read, #BARLıNEOFF and #SECTıON are unknown commands, and #ſTART starts nothing.
+BPM:120
+OFFſET:-1.5
+COURSE:Oni
+LEVEL:8
+#START
+#ſCROLL 2
+1111,
+#BARLıNEOFF
+2222,
+#SECTıON
+#bmſcroll
+1111,
+#END
+COURSE:Hard
+LEVEL:5
+#ſTART
+1111,
+#END
+COURſE:Normal
+LEVEL:3
+#START
+1212,
+#END
+COURSE:Easy
+LEVEL:1
+TıTLE:not a title
+#START
+1,
+#END
